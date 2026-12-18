@@ -71,8 +71,8 @@ This notebook explores and analyzes the **Olympic athletes dataset**, focusing o
 
 ## Contributors
 
-- Dennis Aimin Oon bin Jeffrey Oon (22001610)
-- Adib Rusyaidi Bin Mohd Zaki (22001821)
-- Ahmad Firdaus Bin Ahmad Hafiz (22002552)
-- Amirul Farhan Bin Amir Hamzah (22002786)
-- Muhammad Imran bin Ilias (22001723)
+- Dennis Aimin Oon bin Jeffrey Oon
+- Adib Rusyaidi Bin Mohd Zaki
+- Ahmad Firdaus Bin Ahmad Hafiz
+- Amirul Farhan Bin Amir Hamzah
+- Muhammad Imran bin Ilias
